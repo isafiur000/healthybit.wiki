@@ -8,8 +8,10 @@ $ `echo deb http://download.opensuse.org/repositories/home:/gambas:/stable//xUbu
 \
 $ `curl -fsSL https://download.opensuse.org/repositories/home:gambas:stable//xUbuntu_22.04/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/home_gambas_stable.gpg > /dev/null`
 \
+\
 In terminal run following to update package sources: \
 `sudo apt-get update`
+\
 \
 Install gambas3 \
 $ `sudo apt install gambas3`
